@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Splay",
+  "version": "0.1.0",
+  "description": "Open every new tab as its own window. Pure tabs-to-windows, nothing else.",
+  "homepage_url": "https://openforge.live",
+  "permissions": ["tabs"],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
